@@ -1,0 +1,144 @@
+@font-face {
+    font-family: poppins;
+    src: url('FONTS/Poppins-Regular.ttf');
+}
+
+@font-face {
+    font-family: poppins bold;
+    src: url('FONTS/Poppins-Bold.ttf');
+}
+
+@font-face {
+    font-family: poppins semibold;
+    src: url('FONTS/Poppins-SemiBold.ttf');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+}
+
+.section {
+    width: 100%;
+    height: 650px;
+    background-image: url("IMAGES/imgi_58_header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    width: 85%;
+    height: 50px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FAF9FF;
+}
+
+
+.logo img {
+    width: 120px;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav li a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 12px;
+}
+
+.content {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+    padding-top: 130px;
+    
+}
+
+.content h1 {
+    font-size: 45px;
+    margin-bottom: 17px;
+    color: #222222;
+    font-family: poppins bold;
+    font-size: 48px;
+}
+
+.content p {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #7F7F7F;
+    font-size: 14px;
+}
+
+
+.services {
+    width: 85%;
+    margin: auto;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 35px;
+    color: black;
+    margin-bottom: 20px;
+    font-family: poppins semibold;
+    font-size: 30px;
+}
+
+.services p {
+    font-size: 14px;
+    color: gray;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+}
+
+.service-box {
+    display: flex;
+    align-items: center;
+    width: 40%;
+    padding: 20px;
+    background-color: white;
+    margin-bottom: 20px;
+    
+}
+
+.service-box i {
+    font-size: 50px;
+    color: #DF003A;
+    margin-right: 20px;
+}
+
+.service-box h2 {
+    font-size: 18px;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    font-size: 14px;
+    color: #7B7B7B;
+}
